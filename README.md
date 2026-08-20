@@ -182,10 +182,10 @@ out as `FROM_NUMBER` until you change it over the management API.
    it is used as the `callerId` on every transfer. Leave `PUBLIC_URL` empty to
    use ngrok locally, or set it to your server's public address in production.
 
-6. **Make the variables visible to the process.** `server.py` calls
-   `load_dotenv(dotenv_path="../../.env")`, so a `.env` in the repository root
-   is not picked up automatically. Either export the variables in your shell,
-   or point the loader at the local file:
+6. **Check the variables are visible.** `server.py` resolves `.env` relative to
+   its own location, so the file created above is read no matter which directory
+   you start the server from. To use environment variables instead, export them
+   before launching:
 
    ```bash
    set -a && source .env && set +a
@@ -339,7 +339,7 @@ is reached.
 
 | Symptom | Likely cause | Fix |
 |---------|--------------|-----|
-| Server starts but `FROM_NUMBER` is empty and transfers dial nothing | `load_dotenv(dotenv_path="../../.env")` looks two directories *above* the repository, so a `.env` in the project root is never read | Export the variables into the process — `set -a && source .env && set +a` — or change the path in `server.py` to `.env` |
+| Server starts but `FROM_NUMBER` is empty and transfers dial nothing | No `.env` was created beside `server.py`, or `FROM_NUMBER` is still blank in it | Copy `.env.example` to `.env` next to `server.py` and set `FROM_NUMBER`, or export it — `set -a && source .env && set +a` |
 | Every department transfer rings your own Vobiz number | `MenuConfig` is constructed with `default_operator_number=FROM_NUMBER`, so all five departments start pointing at your DID | `PUT /config/department/{dept_id}` with the real `number` for each department you use |
 | Vobiz reports the Answer URL is unreachable after a restart | ngrok issues a new random hostname on each run, and `BASE_URL` is captured once in `main()` | Re-paste the printed Answer URL into the Vobiz application, or set `PUBLIC_URL` so the base URL is stable |
 | Caller immediately hears "We did not receive your input" | The `<Gather executionTimeout="10">` elapsed with no DTMF — the keypress never reached Vobiz | Confirm the handset and carrier send RFC 2833 DTMF, press firmly during the prompt, or raise `executionTimeout` |
