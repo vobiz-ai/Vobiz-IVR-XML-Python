@@ -1,4 +1,4 @@
-# 01 — Multi-Level IVR Menu
+# Vobiz XML — Multi-Level IVR Menu
 
 A multi-level Interactive Voice Response (IVR) system built on the Vobiz XML API. Callers navigate a two-tier menu using keypad (DTMF) input.
 
@@ -69,3 +69,22 @@ The server prints the **Answer URL** and **Hangup URL** on startup. Paste them i
 - `<Redirect>` — transfers call flow to another endpoint
 - `<Dial><Number>` — connects caller to a phone number
 - `<Hangup>` — ends the call
+
+---
+
+## Built by Team Vobiz
+
+[Vobiz](https://vobiz.ai) is a programmable voice & SIP-trunking platform for
+voice APIs, SIP trunking, and AI voice agents. This repository is built and
+maintained by the Vobiz team.
+
+**Maintainer:** Piyush Sahoo — [piyush@vobiz.ai](mailto:piyush@vobiz.ai) · [LinkedIn](https://www.linkedin.com/in/piyush-s713/)
+
+Questions, or want to talk through an integration? Open an issue on this repo,
+or reach out directly at [piyush@vobiz.ai](mailto:piyush@vobiz.ai).
+
+**Useful links:** [Docs](https://docs.vobiz.ai) · [API reference](https://docs.vobiz.ai/api-reference) · [Sign up](https://vobiz.ai)
+
+## License
+
+[MIT](./LICENSE) © Vobiz
