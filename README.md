@@ -164,5 +164,3 @@ Vobiz calls `/answer` (the **Answer URL**), the `/ivr-*` menu and choice routes,
 ## License
 
 [MIT](./LICENSE) © Vobiz
-
-**Maintainer:** Piyush Sahoo · [LinkedIn](https://www.linkedin.com/in/piyush-s713/)
