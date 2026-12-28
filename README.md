@@ -42,8 +42,8 @@ Run a company phone menu on Vobiz: callers press keys to reach sales, support, b
 ### 1. Clone the repo
 
 ```bash
-git clone https://github.com/vobiz-ai/Vobiz-IVR-XML-Python.git
-cd Vobiz-IVR-XML-Python
+git clone https://github.com/vobiz-ai/vobiz-xml-ivr.git
+cd vobiz-xml-ivr
 ```
 
 ### 2. Install the dependencies
@@ -150,14 +150,14 @@ Vobiz calls `/answer` (the **Answer URL**), the `/ivr-*` menu and choice routes,
 
 - [Docs page for this example](https://www.vobiz.ai/docs/examples/vobiz-ivr-xml-python)
 - [Reference](./REFERENCE.md): the full call flow, file layout, endpoints and customization notes
-- [Call queue with hold music and voicemail](https://github.com/vobiz-ai/Vobiz-Call-Queue-XML-Python): hold callers in a queue until an agent answers.
-- [LiveKit IVR agent with keypad and voice input](https://github.com/vobiz-ai/Vobiz-Livekit-IVR-DTMF-Example): a menu callers can also drive by voice, with an AI agent.
+- [Call queue with hold music and voicemail](https://github.com/vobiz-ai/vobiz-xml-call-queue): hold callers in a queue until an agent answers.
+- [LiveKit IVR agent with keypad and voice input](https://github.com/vobiz-ai/vobiz-livekit-ivr-dtmf): a menu callers can also drive by voice, with an AI agent.
 - [Gather XML element: collect digits or speech](https://www.vobiz.ai/docs/xml/gather): every `<Gather>` attribute.
 - [Dial XML element: connect the call to others](https://www.vobiz.ai/docs/xml/dial): every `<Dial>` attribute.
 
 ## Support
 
-- **A problem with this example:** [open an issue](https://github.com/vobiz-ai/Vobiz-IVR-XML-Python/issues).
+- **A problem with this example:** [open an issue](https://github.com/vobiz-ai/vobiz-xml-ivr/issues).
 - **Your account, your numbers or a live call:** in the [Vobiz Console](https://console.vobiz.ai), click **Support** > **Submit a Ticket**. Include the call UUID and the time of the call. Never share your Auth Token.
 - **Platform status:** [status.vobiz.ai](https://status.vobiz.ai)
 
